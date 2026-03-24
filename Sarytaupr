@@ -1,0 +1,31 @@
+SarytauRP/
+│
+├── fxmanifest.lua
+├── config.lua
+│
+├── shared/
+│   ├── utils.lua
+│   └── framework.lua
+│
+├── server/
+│   ├── main.lua
+│   ├── database.lua
+│   ├── player.lua
+│   ├── economy.lua
+│   ├── jobs.lua
+│   ├── police.lua
+│   ├── heist.lua
+│   ├── business.lua
+│   └── house.lua
+│
+├── client/
+│   ├── main.lua
+│   ├── ui.lua
+│   ├── phone.lua
+│   ├── vehicle.lua
+│   └── hud.lua
+│
+└── html/
+    ├── index.html
+    ├── style.css
+    └── script.js
